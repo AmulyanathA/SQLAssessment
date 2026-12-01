@@ -28,7 +28,12 @@
 - `screenshots/joins_aggregations.png` – Screenshot showing join and aggregation query outputs.
 
 
-## Execution Evidence / Screenshots
-- `screenshots/table_creation.png`
-- `screenshots/query_execution.png`
-- `screenshots/joins_aggregations.png`
+## Execution Screenshots
+### Table Creation & Data Insertion
+![Table Creation](screenshots/table_creation.png)
+
+### CRUD Query Execution
+![Query Execution](screenshots/query_execution.png)
+
+### Joins & Aggregations
+![Joins and Aggregations](screenshots/joins_aggregations.png)
